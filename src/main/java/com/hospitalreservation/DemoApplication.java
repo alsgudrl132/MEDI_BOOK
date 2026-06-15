@@ -1,4 +1,4 @@
-package com.hospitalreservation.demo;
+package com.hospitalreservation;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
